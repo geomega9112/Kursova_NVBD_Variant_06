@@ -1,0 +1,96 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>Polyclinic_SSAS</Database>
+    <Server>DESKTOP-VFFD1FP\LOCALHOSTDB</Server>
+    <ConnectionString>Data Source=DESKTOP-VFFD1FP\LOCALHOSTDB;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>DoNotProcess</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>TYC0ut53fMToGuq1QYp/Vuq1uiA=04.01.2026 18:28:1804.01.2026 1:16:17</TimeStamp>
+        <ID>
+          <String>Polyclinic DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>bhwaJDM8GWqODWyvfEuRz+iq7Fg=07.01.2026 21:26:5404.01.2026 1:19:04</TimeStamp>
+        <ID>
+          <String>Polyclinic DW</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>RTRpV0GJWiZNtDFZFL88d7ZHqDM=04.01.2026 23:01:0104.01.2026 15:05:24</TimeStamp>
+        <ID>
+          <String>Dim Date</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>RMD5ERZH3Wbg+ldgGMyl03vThIo=04.01.2026 23:01:0104.01.2026 15:05:24</TimeStamp>
+        <ID>
+          <String>Dim Doctor</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>3EOtNkhuw/xU5QnS2N67CILOQxg=04.01.2026 23:01:0104.01.2026 15:05:24</TimeStamp>
+        <ID>
+          <String>Dim Payment Type</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>0OWIokJq2omedhWpKgV8EY8RPP8=05.01.2026 15:12:0204.01.2026 15:05:24</TimeStamp>
+        <ID>
+          <String>Dim Patient</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>2HQ54bZLgI12yaluatCORMLkc9c=04.01.2026 23:01:0104.01.2026 15:05:24</TimeStamp>
+        <ID>
+          <String>Dim Disease</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>aDMdwk2wRM9NuU0q/0B6doEWsAs=04.01.2026 18:05:1404.01.2026 18:05:14</TimeStamp>
+        <ID>
+          <String>Dim Medicine</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>zffvgRqvVwbP+TnnhvD89yMkdyE=07.01.2026 21:26:5404.01.2026 15:05:24kpY91RiyRLg94XcNL6Hqc2d2b38=04.01.2026 23:01:0104.01.2026 15:05:24</TimeStamp>
+        <ID>
+          <String>Polyclinic DW</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>Ivk9691MImd//PnrnLQTYNLwuXI=04.01.2026 1:11:5704.01.2026 1:11:55</TimeStamp>
+      <ID>
+        <String>Polyclinic_SSAS</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2026-01-07T19:27:02.456667Z</LastDeployed>
+</DeploymentSnapshot>

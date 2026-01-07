@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="DESKTOP-VFFD1FP_LOCALHOSTDB.PolyclinicDW.sa"
+  DTS:DTSID="{2A6807C8-784E-44D7-B80A-CA546D1D3A95}"
+  DTS:CreationName="OLEDB">
+  <DTS:PropertyExpression
+    DTS:Name="Password">"1234"</DTS:PropertyExpression>
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=.\LOCALHOSTDB;Initial Catalog=PolyclinicDW;Provider=SQLOLEDB.1;Integrated Security=SSPI;Application Name=SSIS-{2A6807C8-784E-44D7-B80A-CA546D1D3A95}DESKTOP-VFFD1FP_LOCALHOSTDB.PolyclinicDW.sa;">
+      <DTS:Password
+        DTS:Name="Password"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAytRdjoatUk2/P/KjU4kZ2AAAAAACAAAAAAAQZgAAAAEAACAAAAAmgr87OlUSirh1mzTVZdSyxUXqX3mK/YH/LGVCwC+VCQAAAAAOgAAAAAIAACAAAABpNTT193pRQP2s6zxRaDZgGEm9o+vkxakKzQ7jyld8gXAAAADOJIxi6vz2Bs0LJUUlCi8BAo4GwHYMG2kdEyPq7l3YQTnpLFyZJUBTomrg9A2Cs2RNwTw8bNvjRQuBjvlApcfk20fBuqBzy6fDtb6t4+uEY/xB8NORWrU1rOyhwHWvXra6l7NaazdBX+isJKw2IrhgQAAAAFtOgel66Qk+6WrAxlxiHEOUbflhvbF8FwOUJGiuwDwbIzcjRRMWC2R491EuQRMZTLCHL2t3zTj6PEa7UlavO7o=</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
